@@ -1,0 +1,22 @@
+# Made-up checks, for Teamboost's own tests of its GitHub integration.
+name: CI
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "built"
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      # A branch whose name says so fails the optional check.
+      - run: |
+          case "$HEAD_REF" in
+            *optional-red*) echo "lint fails on purpose"; exit 1 ;;
+            *) echo "lint passes" ;;
+          esac
+        env:
+          HEAD_REF: ${{ github.head_ref }}
