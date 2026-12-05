@@ -1,5 +1,7 @@
 # Paper kites
 
+Only the diamond needs a tail.
+
 A made-up catalogue of paper kites.
 
 - Diamond: the classic, two sticks and a tail.
