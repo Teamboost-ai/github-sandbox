@@ -1,5 +1,7 @@
 # Looking after a paper kite
 
+Last checked: December 2026.
+
 A few simple habits keep a paper kite flying for many seasons.
 
 ## Storing
@@ -25,3 +27,5 @@ If your kite gets wet, bring it inside and lay it flat on a towel. Let it dry sl
 ## Travelling
 
 Take the sticks out and roll the paper loosely around them, or carry the kite flat in a stiff folder. Wind the line onto its handle and tuck the end in so it does not tangle. Pack the tail separately in a small bag. Keep everything in your hand luggage, where it will not get crushed.
+
+Written for the Northwind kite club.
