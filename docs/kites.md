@@ -1,6 +1,6 @@
 # Paper kites
 
-A made-up catalogue of paper kites.
+A made-up catalogue of paper kites, sorted by when each kite was added.
 
 - Diamond: the classic, two sticks and a tail.
 - Delta: a triangle that flies in light wind.
