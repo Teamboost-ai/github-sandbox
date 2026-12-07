@@ -1,5 +1,7 @@
 # Kite care
 
+Last checked: December 2026.
+
 How to look after a paper kite, so it keeps flying for many seasons.
 
 ## Storing
