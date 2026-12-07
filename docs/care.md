@@ -25,3 +25,7 @@ Shake off any water as soon as you bring the kite in. Lay it flat on a towel in 
 ## Travelling
 
 Carry your kite in a flat tube or a stiff folder so it does not get crushed. Pack the line wound on its winder and the tail rolled up, both in a separate bag. Keep it out of the bottom of a suitcase, where heavy things press on it. On arrival, check the sticks and paper before you fly.
+
+## Flying in the cold
+
+Cold air makes paper stiff and easy to crack, so handle your kite gently. Let it sit outside for a few minutes before launching, so it does not get damp from the change in warmth. Avoid flying in frost or snow, as ice on the paper adds weight and can tear it. Wear gloves to hold the line, and bring the kite indoors slowly to warm up before you fold it.
